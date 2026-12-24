@@ -1,0 +1,42 @@
+{
+  "image": "ink.png",
+  "idea": "Night walk: down into the street, past the lamp, over the roofs, and the moon opens like a lid",
+  "style": "paper",
+  "tempo": "lively",
+  "seconds": 7.0,
+  "loop": true,
+  "frame": {"size": [1080, 1080], "fps": 60, "shutter": 0.6, "centre": [750, 750], "width": 1500},
+  "relief_seconds": 0.7,
+  "layers": [
+    {"name": "lamp", "lasso": [[748, 1428], [768, 1387], [788, 1386], [793, 806], [779, 804], [761, 705], [743, 703], [805, 636], [867, 703], [849, 705], [831, 804], [817, 806], [822, 1386], [842, 1387], [862, 1428]], "depth": 0.62, "thickness": 0.05, "act": [{"do": "shake", "t": 0.25, "angle": 12, "seconds": 1.6, "rate": 2.2}]},
+    {"name": "cat", "lasso": [[1264, 303], [1258, 240], [1262, 116], [1378, 116], [1390, 200], [1444, 200], [1446, 300], [1364, 304], [1320, 312]], "depth": 0.72, "thickness": 0.03, "act": [{"do": "hop", "t": -1.0, "height": 0.3, "seconds": 0.55, "tilt": 20}]},
+    {"name": "left house", "lasso": [[0, 150], [150, 150], [408, 430], [400, 520], [387, 850], [380, 1250], [374, 1499], [0, 1499]], "depth": 0.8, "thickness": 0.35},
+    {"name": "right house", "lasso": [[1117, 1499], [1112, 1100], [1102, 760], [1097, 518], [1212, 384], [1319, 260], [1420, 354], [1499, 430], [1499, 1499]], "cut": "line", "depth": 0.75, "thickness": 0.35},
+    {"name": "cloud left", "lasso": [[485, 330], [600, 262], [700, 320], [690, 378], [520, 378]], "depth": 2.3, "thickness": 0.02, "shadow": 0.35, "dodge": 30},
+    {"name": "cloud right", "lasso": [[969, 380], [1000, 345], [1050, 338], [1130, 380], [1130, 440], [985, 440], [966, 425]], "depth": 2.9, "thickness": 0.02, "shadow": 0.35, "dodge": 30},
+    {"name": "house a", "lasso": [[420, 1104], [426, 764], [495, 664], [562, 760], [562, 1100]], "depth": 1.95, "thickness": 0.12, "dodge": 16, "act": [{"do": "hop", "t": -1.0, "height": 0.09, "seconds": 0.36, "tilt": 6}]},
+    {"name": "house c", "lasso": [[668, 1096], [664, 732], [730, 584], [796, 732], [792, 1092]], "depth": 1.9, "thickness": 0.12, "dodge": 16, "act": [{"do": "hop", "t": -0.88, "height": 0.09, "seconds": 0.36, "tilt": 6}]},
+    {"name": "house e", "lasso": [[918, 1096], [914, 750], [980, 624], [1048, 752], [1042, 1102]], "depth": 1.85, "thickness": 0.12, "dodge": 16, "act": [{"do": "hop", "t": -0.76, "height": 0.09, "seconds": 0.36, "tilt": 6}]},
+    {"name": "house b", "lasso": [[558, 1100], [558, 800], [614, 682], [672, 800], [672, 1096]], "cut": "line", "depth": 2.1, "thickness": 0.12, "dodge": 16, "act": [{"do": "hop", "t": -0.94, "height": 0.09, "seconds": 0.36, "tilt": 6}]},
+    {"name": "house d", "lasso": [[788, 1092], [788, 790], [856, 698], [922, 790], [922, 1096]], "cut": "line", "depth": 2.1, "thickness": 0.12, "dodge": 16, "act": [{"do": "hop", "t": -0.82, "height": 0.09, "seconds": 0.36, "tilt": 6}]},
+    {"name": "house f", "lasso": [[1040, 1102], [1038, 800], [1104, 672], [1170, 800], [1170, 1106]], "cut": "line", "depth": 2.1, "thickness": 0.12, "dodge": 16, "act": [{"do": "hop", "t": -0.7, "height": 0.09, "seconds": 0.36, "tilt": 6}]},
+    {"name": "street", "type": "floor", "line": [[380, 1106], [800, 1091], [1108, 1108]], "horizon": 1000, "beyond": "plain", "depth": 2.2},
+    {"name": "star 1", "lasso": [[534, 172], [586, 172], [586, 228], [534, 228]], "depth": 2.5, "thickness": 0.002, "shadow": 0},
+    {"name": "star 2", "lasso": [[594, 442], [646, 442], [646, 498], [594, 498]], "depth": 2.8, "thickness": 0.002, "shadow": 0},
+    {"name": "star 3", "lasso": [[984, 492], [1036, 492], [1036, 548], [984, 548]], "depth": 3.1, "thickness": 0.002, "shadow": 0, "act": [{"do": "spin", "t": 2.7, "axis": [0, 1, 0], "turns": 2, "seconds": 0.9}]},
+    {"name": "star 4", "lasso": [[1034, 152], [1086, 152], [1086, 208], [1034, 208]], "depth": 3.0, "thickness": 0.002, "shadow": 0},
+    {"name": "moon", "lasso": [[800, 190], [930, 235], [985, 370], [930, 510], [800, 555], [670, 510], [615, 370], [670, 235]], "depth": 3.9, "thickness": 0.03, "shadow": 0.5, "break": {"t": 4.15, "style": "swing", "hinge": "left", "seconds": 0.95, "opening": 0.93, "tunnel": 0.05}}
+  ],
+  "camera": {
+    "start_pace": 1.0,
+"through": [
+      {"over": [790, 800], "depth": 0.3, "pace": 0.8},
+      {"over": [880, 930], "depth": 0.75, "pace": 1.9},
+      {"over": [850, 800], "depth": 1.5, "pace": 0.9},
+      {"over": [850, 560], "depth": 2.05, "pace": 2.8},
+      {"over": [745, 400], "depth": 2.9, "pace": 1.5},
+      {"over": [800, 370], "depth": 4.4}
+    ],
+    "look_ahead": 0.5, "follow": 0.8, "bank": 0.8, "settle": 0.9
+  }
+}

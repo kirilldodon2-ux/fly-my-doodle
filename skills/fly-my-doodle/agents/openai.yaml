@@ -1,0 +1,7 @@
+interface:
+  display_name: "Fly My Doodle"
+  short_description: "Fly a camera through any flat drawing in 3D"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+  brand_color: "#a0489f"
+  default_prompt: "Use $fly-my-doodle to turn this drawing into a looping vertical video the camera flies through."

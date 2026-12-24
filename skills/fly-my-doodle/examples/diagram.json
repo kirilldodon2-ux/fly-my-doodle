@@ -1,0 +1,51 @@
+{
+  "image": "diagram.png",
+  "idea": "Fly round the diagram as if over a table: every card jumps up when its turn comes, then dive through the sun",
+  "style": "paper",
+  "tempo": "lively",
+  "seconds": 10.0,
+  "loop": true,
+  "shadow": 0.3,
+  "frame": {"size": [1920, 1080], "fps": 60, "shutter": 0.6, "centre": [797, 498], "width": 1595},
+  "relief_seconds": 0.7,
+  "backdrop_depth": 1.0,
+  "layers": [
+    {"name": "drop 1", "lasso": [[1199, 226], [1239, 226], [1239, 282], [1199, 282]], "depth": 0.985, "thickness": 0.006, "with": "rain card", "act": [{"do": "drop", "t": 5.05, "hang": 0.05, "gravity": 0.9, "swing": 4}]},
+    {"name": "drop 2", "lasso": [[1249, 240], [1289, 240], [1289, 296], [1249, 296]], "depth": 0.985, "thickness": 0.006, "with": "rain card", "act": [{"do": "drop", "t": 5.2, "hang": 0.05, "gravity": 0.9, "swing": 4}]},
+    {"name": "drop 3", "lasso": [[1299, 226], [1339, 226], [1339, 282], [1299, 282]], "depth": 0.985, "thickness": 0.006, "with": "rain card", "act": [{"do": "drop", "t": 5.12, "hang": 0.05, "gravity": 0.9, "swing": 4}]},
+    {"name": "drop 4", "lasso": [[1349, 240], [1389, 240], [1389, 296], [1349, 296]], "depth": 0.985, "thickness": 0.006, "with": "rain card", "act": [{"do": "drop", "t": 5.27, "hang": 0.05, "gravity": 0.9, "swing": 4}]},
+    {"name": "grey cloud", "lasso": [[1205, 98], [1412, 98], [1412, 222], [1205, 222]], "depth": 0.98, "thickness": 0.015, "with": "rain card", "act": [{"do": "shake", "t": 4.95, "angle": 9, "seconds": 0.8, "rate": 5}]},
+    {"name": "white cloud", "lasso": [[165, 125], [408, 125], [408, 275], [165, 275]], "depth": 0.98, "thickness": 0.015, "with": "cloud card", "act": [{"do": "hop", "t": 3.5, "height": 0.06, "seconds": 0.42, "tilt": 4}]},
+    {"name": "wave 1", "lasso": [[120, 677], [452, 677], [452, 722], [120, 722]], "depth": 0.985, "thickness": 0.008, "with": "sea card", "act": [{"do": "hop", "t": 1.85, "height": 0.035, "seconds": 0.42, "tilt": 4}]},
+    {"name": "wave 2", "lasso": [[120, 722], [452, 722], [452, 767], [120, 767]], "depth": 0.985, "thickness": 0.008, "with": "sea card", "act": [{"do": "hop", "t": 1.97, "height": 0.035, "seconds": 0.42, "tilt": 4}]},
+    {"name": "wave 3", "lasso": [[120, 767], [452, 767], [452, 812], [120, 812]], "depth": 0.985, "thickness": 0.008, "with": "sea card", "act": [{"do": "hop", "t": 2.09, "height": 0.035, "seconds": 0.42, "tilt": 4}]},
+    {"name": "mountains", "lasso": [[1135, 632], [1480, 632], [1480, 824], [1135, 824]], "depth": 0.98, "thickness": 0.018, "with": "river card", "act": [{"do": "hop", "t": 6.3, "height": 0.04, "seconds": 0.42, "tilt": 4}]},
+    {"name": "sea card", "lasso": [[70, 606], [496, 606], [496, 920], [70, 920]], "depth": 0.992, "thickness": 0.012, "act": [{"do": "pop", "t": 1.5, "by": 0.09, "tilt": [-9, 8, 0]}]},
+    {"name": "arrow up", "lasso": [[178, 392], [266, 392], [266, 606], [178, 606]], "depth": 0.994, "thickness": 0.01, "act": [{"do": "pop", "t": 2.55, "by": 0.05, "tilt": [-6, 0, 0]}]},
+    {"name": "cloud card", "lasso": [[70, 76], [496, 76], [496, 392], [70, 392]], "depth": 0.992, "thickness": 0.012, "act": [{"do": "pop", "t": 3.15, "by": 0.09, "tilt": [-9, 8, 0]}]},
+    {"name": "arrow right", "lasso": [[497, 98], [1098, 98], [1098, 238], [497, 238]], "depth": 0.994, "thickness": 0.01, "act": [{"do": "pop", "t": 4.0, "by": 0.05, "tilt": [0, 6, 0]}]},
+    {"name": "rain card", "lasso": [[1099, 76], [1524, 76], [1524, 392], [1099, 392]], "depth": 0.992, "thickness": 0.012, "act": [{"do": "pop", "t": 4.6, "by": 0.09, "tilt": [-9, -8, 0]}]},
+    {"name": "arrow down", "lasso": [[1325, 392], [1420, 392], [1420, 606], [1325, 606]], "depth": 0.994, "thickness": 0.01, "act": [{"do": "pop", "t": 5.55, "by": 0.05, "tilt": [6, 0, 0]}]},
+    {"name": "river card", "lasso": [[1099, 606], [1524, 606], [1524, 920], [1099, 920]], "depth": 0.992, "thickness": 0.012, "act": [{"do": "pop", "t": 5.95, "by": 0.09, "tilt": [-9, -8, 0]}]},
+    {"name": "arrow left", "lasso": [[497, 768], [1098, 768], [1098, 902], [497, 902]], "depth": 0.994, "thickness": 0.01, "act": [{"do": "pop", "t": 6.7, "by": 0.05, "tilt": [0, -6, 0]}]},
+    {"name": "sun", "lasso": [[909, 499], [900, 542], [876, 578], [840, 602], [797, 611], [754, 602], [718, 578], [694, 542], [685, 499], [694, 456], [718, 420], [754, 396], [797, 387], [840, 396], [876, 420], [900, 456]], "depth": 0.99, "thickness": 0.016, "break": {"t": 8.65, "style": "fall", "opening": 0.86, "tunnel": 0.05, "hang": 0.15}},
+    {"name": "rays", "all": true, "lasso": [[600, 300], [996, 300], [996, 698], [600, 698]], "depth": 0.994, "thickness": 0.01, "act": [{"do": "spin", "t": 8.0, "axis": [0, 0, 1], "turns": 0.5, "seconds": 0.8}]}
+  ],
+  "camera": {
+    "through": [
+      {"at": [330, 690], "depth": 0.5, "tilt": 20, "pace": 1.3},
+      {"at": [290, 750], "depth": 0.57, "tilt": 27, "pace": 0.6},
+      {"at": [250, 500], "depth": 0.66, "tilt": 32, "pace": 1.6},
+      {"at": [290, 250], "depth": 0.57, "tilt": 24, "pace": 0.6},
+      {"at": [800, 170], "depth": 0.68, "tilt": 34, "pace": 2.4},
+      {"at": [1310, 250], "depth": 0.57, "tilt": 24, "pace": 0.6},
+      {"at": [1370, 500], "depth": 0.66, "tilt": 32, "pace": 1.7},
+      {"at": [1310, 765], "depth": 0.57, "tilt": 26, "pace": 0.6},
+      {"at": [960, 720], "depth": 0.6, "tilt": 26, "pace": 2.2},
+      {"at": [797, 499], "depth": 0.7, "tilt": 6, "pace": 0.8},
+      {"over": [797, 499], "depth": 1.0, "tilt": 0, "pace": 1.5},
+      {"over": [797, 499], "depth": 1.12}
+    ],
+    "start_pace": 1.2, "look_ahead": 0.35, "follow": 0.1, "bank": 0.6, "settle": 0.8
+  }
+}

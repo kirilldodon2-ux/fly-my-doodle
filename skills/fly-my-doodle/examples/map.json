@@ -1,0 +1,38 @@
+{
+  "image": "map.png",
+  "idea": "Become a train: dive to street level, ride the red line round its bends, rise over the last station and drop through it",
+  "style": "flat",
+  "tempo": "lively",
+  "seconds": 6.1,
+  "loop": true,
+  "shadow": 0.28,
+  "frame": {"size": [1920, 1080], "fps": 60, "shutter": 0.6, "centre": [800, 1150], "width": 1600},
+  "sky": [687, 113],
+  "relief_seconds": 0.8,
+  "backdrop_depth": 1.0,
+  "layers": [
+    {"name": "gate", "pick": [[554, 207]], "depth": 0.95, "thickness": 0.05, "relief": 0.004, "break": {"t": 4.7, "style": "fall", "opening": [560, 240], "tunnel": 0.05, "hang": 0.15}},
+    {"name": "stations", "all": true, "pick": [[794, 867]], "holes": false, "depth": 0.96, "thickness": 0.04, "relief": 0.004},
+    {"name": "red line", "all": true, "pick": [[800, 1550]], "depth": 0.968, "thickness": 0.032},
+    {"name": "yellow line", "all": true, "pick": [[600, 1140]], "depth": 0.972, "thickness": 0.028},
+    {"name": "blue line", "all": true, "pick": [[200, 760]], "depth": 0.976, "thickness": 0.024},
+    {"name": "green line", "all": true, "pick": [[1300, 900]], "depth": 0.98, "thickness": 0.02},
+    {"name": "violet line", "all": true, "pick": [[1000, 240]], "depth": 0.984, "thickness": 0.016},
+    {"name": "parks", "all": true, "pick": [[330, 400]], "depth": 0.992, "thickness": 0.008},
+    {"name": "river", "all": true, "pick": [[300, 1110]], "depth": 0.997, "thickness": 0.003}
+  ],
+  "camera": {
+    "through": [
+      {"over": [800, 1100], "depth": 0.62, "tilt": 20, "pace": 2.2},
+      {"over": [800, 960], "depth": 0.895, "tilt": 66, "pace": 1.0},
+      {"over": [800, 770], "depth": 0.92, "tilt": 72, "pace": 1.2},
+      {"over": [690, 580], "depth": 0.92, "tilt": 72, "pace": 1.4},
+      {"over": [565, 425], "depth": 0.90, "tilt": 64, "pace": 1.2},
+      {"over": [560, 290], "depth": 0.84, "tilt": 28, "pace": 0.8},
+      {"over": [560, 240], "depth": 0.87, "tilt": 0, "pace": 0.6},
+      {"over": [560, 240], "depth": 1.0, "tilt": 0, "pace": 1.0},
+      {"over": [560, 240], "depth": 1.1}
+    ],
+    "start_pace": 2.0, "look_ahead": 0.35, "bank": 0.5, "settle": 0.9
+  }
+}

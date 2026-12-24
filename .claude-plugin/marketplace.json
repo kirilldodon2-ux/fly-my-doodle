@@ -1,0 +1,25 @@
+{
+  "name": "fly-my-doodle",
+  "description": "Turn one flat drawing into a finished video in which the camera flies through it in 3D.",
+  "owner": {
+    "name": "Kirill Dodon",
+    "url": "https://dodon.one"
+  },
+  "plugins": [
+    {
+      "name": "fly-my-doodle",
+      "version": "1.0.0",
+      "description": "Turn one flat drawing into a finished video in which the camera flies through it in 3D.",
+      "author": {
+        "name": "Kirill Dodon",
+        "url": "https://dodon.one"
+      },
+      "homepage": "https://github.com/kirilldodon2-ux/fly-my-doodle",
+      "repository": "https://github.com/kirilldodon2-ux/fly-my-doodle",
+      "license": "PolyForm-Noncommercial-1.0.0",
+      "keywords": ["drawing", "animation", "video", "parallax", "3d", "camera", "loop", "reel", "diagram", "opencv", "ffmpeg"],
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

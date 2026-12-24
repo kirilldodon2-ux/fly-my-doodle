@@ -1,0 +1,37 @@
+{
+  "image": "poster.png",
+  "idea": "Skim over the waves, the boat leaps over the camera, dive through the sun",
+  "style": "flat",
+  "tempo": "lively",
+  "seconds": 6.0,
+  "loop": true,
+  "frame": {"size": [1080, 1920], "fps": 60, "shutter": 0.6, "centre": [640, 800], "width": 900},
+  "sky": [168, 393],
+  "relief_seconds": 0.7,
+  "layers": [
+    {"name": "near wave", "type": "ridge", "pick": [[161, 1461]], "depth": 0.5, "thickness": 0.22, "sway": {"shift": [0.16, 0.05, 0], "period": 1.5, "phase": 0.25}},
+    {"name": "middle wave", "type": "ridge", "pick": [[929, 1277]], "depth": 0.8, "thickness": 0.18, "sway": {"shift": [-0.13, 0.05, 0], "period": 2.0, "phase": 0.25}},
+    {"name": "far wave", "type": "ridge", "pick": [[700, 1160]], "depth": 1.15, "thickness": 0.15, "sway": {"shift": [0.1, 0.04, 0], "period": 2.0, "phase": 0.25}},
+    {"name": "hull", "pick": [[399, 1073]], "depth": 1.35, "thickness": 0.12, "act": [{"do": "hop", "t": -0.95, "height": 0.2, "seconds": 0.55, "tilt": 12}, {"do": "hop", "t": 1.15, "height": 0.75, "seconds": 1.15, "tilt": 26}]},
+    {"name": "mast", "pick": [[570, 620]], "depth": 1.36, "thickness": 0.02, "with": "hull"},
+    {"name": "white sail", "pick": [[478, 928]], "depth": 1.37, "thickness": 0.03, "with": "hull"},
+    {"name": "yellow sail", "pick": [[689, 980]], "lasso": [[583, 690], [780, 1016], [583, 1016]], "depth": 1.37, "thickness": 0.03, "with": "hull"},
+    {"name": "bird left", "pick": [[299, 259]], "depth": 1.5, "thickness": 0.02, "sway": {"angle": [38, 0, 8], "period": 0.75}},
+    {"name": "bird small", "pick": [[419, 336]], "depth": 2.2, "thickness": 0.02, "sway": {"angle": [38, 0, -8], "period": 0.6}},
+    {"name": "bird right", "pick": [[979, 227]], "depth": 1.9, "thickness": 0.02, "sway": {"angle": [38, 0, 8], "period": 0.67}},
+    {"name": "right hill", "type": "ridge", "pick": [[1001, 908]], "depth": 2.3, "thickness": 0.12},
+    {"name": "left hill", "type": "ridge", "pick": [[155, 980]], "depth": 2.6, "thickness": 0.12},
+    {"name": "sun", "pick": [[903, 605], [689, 520]], "depth": 4.0, "thickness": 0.05, "break": {"t": 3.75, "style": "fall", "opening": [689, 520], "tunnel": 0.05}}
+  ],
+  "camera": {
+    "start_pace": 1.2,
+    "through": [
+      {"over": [560, 900], "depth": 0.45, "pace": 0.8},
+      {"over": [760, 1000], "depth": 1.0, "pace": 0.7},
+      {"over": [800, 640], "depth": 1.7, "pace": 2.2},
+      {"over": [560, 560], "depth": 2.6, "pace": 1.2},
+      {"over": [640, 560], "depth": 4.6}
+    ],
+    "look_ahead": 0.5, "follow": 0.85, "bank": 0.8, "settle": 0.8
+  }
+}

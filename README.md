@@ -1,6 +1,6 @@
 # Fly My Doodle
 
-**Give it one flat drawing, get a video in which the camera flies through it.** A skill for Claude Code, Codex, Cursor and other AI agents.
+**Give it one flat drawing, get a video in which the camera flies through it.** A skill for Claude Code, Codex, Cursor, Antigravity, Copilot, Gemini CLI and other AI agents.
 
 ![A camera dives into a pen drawing of a town at night, passes a street lamp, rises over the roofs and flies through the moon back into the same drawing. A black cat jumps on the roof.](media/ink.webp)
 
@@ -39,6 +39,7 @@ It asks which of your agents should get the skill. You also need Python 3.9 or n
 | Claude Code | `.claude/skills/fly-my-doodle/` |
 | Codex | `.agents/skills/fly-my-doodle/` |
 | Cursor | `.agents/skills/fly-my-doodle/` or `.cursor/skills/fly-my-doodle/` |
+| Antigravity, GitHub Copilot, Gemini CLI, OpenCode, Windsurf | `.agents/skills/fly-my-doodle/` |
 | Other agents with skills | the folder named in their documentation |
 | Local models and anything else | anywhere, then say "Read fly-my-doodle/SKILL.md and follow it" |
 
